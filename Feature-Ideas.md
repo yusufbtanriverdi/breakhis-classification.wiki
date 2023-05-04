@@ -4,3 +4,6 @@ Kadhim, R.R., & Kamil, M.Y. (2022). Evaluation of Machine Learning Models for Br
 
 - Results are really oscillating! But could be useful.
 
+2. Wavelet packet transform (WPT), Gabor wavelet transform (GWT), FOS first order statistics, HOS higher order statistics.
+
+Trivizakis E, Ioannidis GS, Souglakos I, Karantanas AH, Tzardi M, Marias K. A neural pathomics framework for classifying colorectal cancer histopathology images based on wavelet multi-scale texture analysis. Sci Rep. 2021 Jul 30;11(1):15546. doi: 10.1038/s41598-021-94781-6. PMID: 34330946; PMCID: PMC8324876.

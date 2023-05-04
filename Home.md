@@ -35,12 +35,27 @@ Khalil, S., Nawaz, U., Zubariah, Mushtaq, Z., Arif, S., ur Rehman, M.Z., Qureshi
 
 - Shrinking the images -> standardizing the intensities (probably by mean and std normalization) and creating patch sizes (dividing images into patches could augment our data too.)
 
-## Results from Other studies
+4.*"Image Preprocessing and Augmentation: We have used batch size of 16, to prevent it from poor generalization. Also, smaller batch size helps in
+understanding the data in early stages of training. We also have used image augmentation to artificially increase the training images from the existing images. This diversifies the quality of data available. For image data augmentation we have used the “Image Data Generator'' class from Keras deeplearning library. We have used functions like Horizontal and Vertical Flip, Rotation and Zoom Range for this purpose."
 
-1. *"A voting ensemble technique that combines the estimated class probability scores from individual **support vector machine (SVM)** models is applied to increase the final accuracy. Each different model is evaluated using 10-fold cross validation. The average performance of each algorithm from random trial testing in a publicly available histopathology dataset using our method provides a maximum patch level accuracy of **98.36%** with specificity **98.73%** and sensitivity of **98.21%** which are comparable to state-of-the-art"*
+Kushwaha, S., Adil, M., Abuzar, M., Nazeer, A., & Singh, S.K. (2021). Deep learning-based model for breast cancer histopathology image classification. 2021 2nd International Conference on Intelligent Engineering and Management (ICIEM), 539-543.
 
-Chowdhary, J., & Sankaran, P. (2022). Voting Ensemble SVM Model for Deep CNN Based Breast Histopathology Classification. 2022 IEEE 19th India Council International Conference (INDICON), 1-6.
+5. The article discusses the challenges of variability in histological images and proposes a two-stage preprocessing technique to improve the robustness of the classification framework and avoid overfitting. The first stage uses Retinex theory to enhance contrast, and the second stage uses a histogram-based technique to normalize the image. Specifically, the second stage uses Level Adaptive Histogram Equalization (CLAHE), which applies histogram equalization locally on equally sized tiles, clips the histogram at a predefined value, and determines the contrast enhancement for each tile based on the slope of the cumulative distribution function (CDF). Interpolation or filtering is used to minimize artifacts among neighboring tiles. The proposed preprocessing technique can improve the performance of the training and prediction stages of histopathological image analysis.
 
-2. Bozaba, E., Solmaz, G., Yazici, Ç., Özsoy, G., Tokat, F., Iheme, L.O., Çayir, S., Ayalti, S., Kayhan, C.K., & Ince, Ü. (2021). Nuclei Detection on Breast Cancer Histopathology Images Using RetinaNet. 2021 29th Signal Processing and Communications Applications Conference (SIU), 1-4.
+Elmannai, H., Hamdi, M., & Algarni, A.D. (2021). Deep Learning Models Combining for Breast Cancer Histopathology Image Classification. Int. J. Comput. Intell. Syst., 14, 1003-1013.
 
-- A retina net using paper. 78 % in mAP.
+6. Here is the summary of steps described in the paper:
+
+- Resizing
+- Re-balancing the classes: A method of rebalancing the number of classes in datasets with unequal classes to avoid bias that leans towards the majority and produce false values in the model. Methods such as data augmentation, under-sampling, or over-sampling can be used to achieve this.
+
+- Normalization
+- Image Contrast Enhancement
+
+- Multiresolution Segmentation: A method of converting pixels into superpixels using a multiresolution segmentation algorithm. This method can be used as an optimization approach to deal with large-scale breast cancer histopathological images.
+
+- Stain Normalization: A method of normalizing breast cancer histopathological images using an algorithm that converts RGB slides to optical density (OD) and removes transparent pixels or data with lower than threshold β. The algorithm then computes singular value decomposition (SVD) for OD tuples, creates a plane from the SVD directions corresponding to the two largest singular values (higher variance), projects the values onto the plane spanned by the eigenvectors corresponding to the two largest eigenvalues, calculates the angle of each point for the first SVD direction, determines the stain concentrations by finding robust extremes, α th and (100−α) th percentiles of the angle, converts the extreme values back to OD space, and finally deconvolves the image using the determined stain vectors.
+
+- Stain Normalization with Color Transfer Between Images: A method of normalizing histopathological images by matching the statistical color histogram of one image as the source image for another one. This method first converts the RGB to CIE LAB color space to decorrelate the channels, calculates the mean and standard deviation for each channel separately to correct the colors, and normalizes the stain pictures using the target image.
+
+Shahidi, F., Mohd Daud, S., Abas, H., Ahmad, N.A., & Maarop, N. (2020). Breast Cancer Classification Using Deep Learning Approaches and Histopathology Image: A Comparison Study. IEEE Access, 8, 187531-187552.

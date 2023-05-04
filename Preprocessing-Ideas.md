@@ -29,13 +29,13 @@ Wang, J., Zhu, T., Liang, S., Karthiga, R., Narasimhan, K., & Vellaiappan, E. (2
 
 - Accuracy is higher than % 85.
 
-3.*"...Preprocessing the original image data includes shrinking the images, standardizing the intensities, and extracting patches of size 50 × 50 pixels."*
+3. *"...Preprocessing the original image data includes shrinking the images, standardizing the intensities, and extracting patches of size 50 × 50 pixels."*
 
 Khalil, S., Nawaz, U., Zubariah, Mushtaq, Z., Arif, S., ur Rehman, M.Z., Qureshi, M.F., Malik, A., Aleid, A., & Alhussaini, K. (2023). Enhancing Ductal Carcinoma Classification Using Transfer Learning with 3D U-Net Models in Breast Cancer Imaging. Applied Sciences.
 
 - Shrinking the images -> standardizing the intensities (probably by mean and std normalization) and creating patch sizes (dividing images into patches could augment our data too.)
 
-4.*"Image Preprocessing and Augmentation: We have used batch size of 16, to prevent it from poor generalization. Also, smaller batch size helps in
+4. *"Image Preprocessing and Augmentation: We have used batch size of 16, to prevent it from poor generalization. Also, smaller batch size helps in
 understanding the data in early stages of training. We also have used image augmentation to artificially increase the training images from the existing images. This diversifies the quality of data available. For image data augmentation we have used the “Image Data Generator'' class from Keras deeplearning library. We have used functions like Horizontal and Vertical Flip, Rotation and Zoom Range for this purpose."
 
 Kushwaha, S., Adil, M., Abuzar, M., Nazeer, A., & Singh, S.K. (2021). Deep learning-based model for breast cancer histopathology image classification. 2021 2nd International Conference on Intelligent Engineering and Management (ICIEM), 539-543.
